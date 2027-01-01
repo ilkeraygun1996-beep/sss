@@ -20,6 +20,13 @@
       "skillPath": "skills/viral-short-form-ideas/SKILL.md",
       "source": "vyralcontent/content-skills",
       "sourceType": "github"
+    },
+    "viral-youtube-shorts": {
+      "commit": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+      "computedHash": "fbba03f8b22f6febfc6fe102a9f2d7b29d2a8b118f76ba85bf33e833502d7306",
+      "skillPath": "skills/viral-youtube-shorts/SKILL.md",
+      "source": "vyralcontent/content-skills",
+      "sourceType": "github"
     }
   },
   "version": 2
