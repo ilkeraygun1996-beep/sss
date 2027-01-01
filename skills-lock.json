@@ -6,6 +6,13 @@
       "skillPath": "skills/viral-short-form/SKILL.md",
       "source": "vyralcontent/content-skills",
       "sourceType": "github"
+    },
+    "viral-short-form-ideas": {
+      "commit": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+      "computedHash": "600967a77128e0881164e4c07f2adefedddd5149b4c5812e124768155540a379",
+      "skillPath": "skills/viral-short-form-ideas/SKILL.md",
+      "source": "vyralcontent/content-skills",
+      "sourceType": "github"
     }
   },
   "version": 2
